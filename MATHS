@@ -1,0 +1,26 @@
+import tkinter,tkinter.ttk
+bg=tkinter.Tk()
+title=tkinter.Label(bg,text="maths tables")
+title.grid(row=1,column=2)
+num=tkinter.Label(bg,text="number and range")
+num.grid(row=2,column=1)
+mult=tkinter.ttk.Combobox(bg,text="")
+mult.grid(row=2,column=2)
+nums=[]
+for i in range(1,13):
+    nums.append(i)
+mult["values"]=nums
+ranges=tkinter.IntVar()
+
+range1=tkinter.Radiobutton(bg,text="10",variable=ranges,value=10)
+range1.grid(row=2,column=3)
+range2=tkinter.Radiobutton(bg,text="20",variable=ranges,value=20)
+range2.grid(row=3,column=3)
+range3=tkinter.Radiobutton(bg,text="30",variable=ranges,value=30)
+range3.grid(row=4,column=3)
+def tabel():
+    pass
+gen=tkinter.Button(bg,text="generate")
+gen.grid(row=5,column=2)
+
+bg.mainloop()
